@@ -1,4 +1,4 @@
-Welcome to the espeak-ng-espeakedit wiki!
+[Welcome to the espeak-ng-espeakedit wiki!](https://github.com/barionleg/espeak-ng-espeakedit/wiki/Home/)
 
 
 
